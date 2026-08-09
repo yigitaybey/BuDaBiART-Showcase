@@ -43,4 +43,4 @@ The site is fully equipped with OpenGraph and Twitter card tags, ensuring that w
 <br>
 
 ---
-*Developed by [Yiğit Aybey](https://github.com/yigitaybeytr) | [LinkedIn](https://linkedin.com/in/yigitaybey)*
+*Developed by [Yiğit Aybey](https://github.com/yigitaybey) | [LinkedIn](https://linkedin.com/in/yigitaybey)*
