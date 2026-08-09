@@ -7,23 +7,24 @@
 <br>
 
 ## Project Overview
-BUDABI.ART is a multi-page web platform built entirely from scratch. The core philosophy behind this project was to avoid bulky frameworks and template engines. By relying purely on **Vanilla JavaScript, HTML5, and CSS3**, the platform achieves lightning-fast load times and a completely bespoke user interface tailored to the brand's dark, modern, and independent aesthetic.
+BUDABI.ART is a multi-page web platform built for an independent culture and art organization. The project leverages **Bootstrap** for a rock-solid responsive foundation, combined with heavily customized CSS to achieve a bespoke, dark, and modern aesthetic that breaks away from standard template looks.
 
 ## Tech Stack & Architecture
-* **Frontend:** HTML5, CSS3 (Custom Grid & Flexbox)
-* **Logic & Interactivity:** Vanilla JavaScript (No React, No Vue, No jQuery)
-* **Design Philosophy:** Mobile-First, Dark Theme UI, Zero-Dependency
+* **Frontend Foundation:** HTML5, Bootstrap (Responsive Grid)
+* **Custom Styling:** Custom CSS3 (Gradients, Hover Animations, Dark UI)
+* **Logic & Interactivity:** Vanilla JavaScript
+* **Design Philosophy:** Mobile-First, Dark Theme UI
 
 ## Key Features & Engineering Highlights
 
-### 1. Bespoke UI & Dynamic Cards
-The portfolio section features custom-built, Netflix-style show cards (e.g., *Geleceğe Mikrofon*, *Konuğa Cahil*). These utilize complex CSS gradients, hover transitions, and glowing neon effects that feel premium without requiring external animation libraries.
+### 1. Bespoke UI over Bootstrap
+While utilizing Bootstrap for rapid responsive layouts, the portfolio section features custom-built, Netflix-style show cards (e.g., *Geleceğe Mikrofon*, *Konuğa Cahil*). These utilize complex CSS gradients, hover transitions, and glowing neon effects that overwrite default framework styles for a premium feel.
 
 ### 2. Performance & Media Management
-To ensure immediate loading, I avoided heavy CDN services. All visuals, including the high-resolution team portraits and background textures, are locally optimized. 
+To ensure immediate loading, visuals including high-resolution team portraits and background textures are locally optimized, keeping the site blazing fast.
 
 ### 3. Secure & Interactive Contact Form
-I implemented a highly customized contact form complete with topic selection and a native "Robot Değilim" (Anti-bot) mechanism simulation. This keeps the UX seamless without relying on ugly, slow-loading third-party iframes.
+I implemented a highly customized contact form complete with topic selection and a native "Robot Değilim" (Anti-bot) mechanism simulation, keeping the UX seamless without relying on slow-loading third-party iframes.
 
 ### 4. Semantic SEO & Social Metadata
 The site is fully equipped with OpenGraph and Twitter card tags, ensuring that when the studio's content is shared across social media (Instagram, TikTok, YouTube), the previews are perfectly formatted.
